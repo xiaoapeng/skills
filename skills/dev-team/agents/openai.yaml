@@ -1,0 +1,4 @@
+interface:
+  display_name: "开发团队"
+  short_description: "每个交付目标由自己的主会话负责，小任务直接完成，复杂工作按需组队"
+  default_prompt: "使用 $dev-team 在本会话持续按团队模式协作，先讨论需求，等我说「开始开发」再实施。"
