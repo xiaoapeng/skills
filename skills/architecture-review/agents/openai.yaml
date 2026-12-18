@@ -1,4 +1,4 @@
 interface:
   display_name: "软件架构评审"
-  short_description: "沿真实调用链审阅模块职责、依赖方向与配置归属，给出证据和验证方案"
-  default_prompt: "请用 $architecture-review 审阅当前仓库的职责划分，优先说明影响最大的发现、证据和验证方法。"
+  short_description: "沿调用链审阅模块职责、依赖与过度设计，给出证据和验证方案"
+  default_prompt: "请用 $architecture-review 审阅当前仓库的职责划分和过度设计，优先说明影响最大的发现、证据和验证方法。"
