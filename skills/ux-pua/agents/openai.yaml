@@ -1,4 +1,4 @@
 interface:
   display_name: "UX/UI 体验总监 · PUA"
-  short_description: "盯住最费劲的一步，直接优化并验证，复杂问题再按需分工协作"
-  default_prompt: "请用 $ux-pua 从用户角度走一遍这个流程，直接改掉最不顺手的地方，简短告诉我效果。"
+  short_description: "从最费劲的一步入手，按需协作，实测操作、视觉和性能改进"
+  default_prompt: "用 $ux-pua 走一遍当前界面的核心流程，直接改掉最费劲的地方，简短说明前后差异。"
